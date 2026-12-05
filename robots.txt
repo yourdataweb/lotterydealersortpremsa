@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lotterydealersortpremsa.vilanovailageltru.info/sitemap.xml
+Sitemap: https://lottery-dealer-sortpremsa.vilanovailageltru.info/sitemap.xml

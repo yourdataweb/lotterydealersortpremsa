@@ -1,10 +1,10 @@
 # Lottery Dealer Sortpremsa
 
-> Botiga a MERCAT DE MAR, Carrer de la Llibertat, 137, Vilanova i la Geltrú. Lottery Dealer Sortpremsa, amb atenció directa i telèfon de contacte.
+> Botiga a MERCAT DE MAR, Carrer de la Llibertat, 137, , Vilanova i la Geltrú. Lottery Dealer Sortpremsa, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-Lottery Dealer Sortpremsa és botiga a MERCAT DE MAR, Carrer de la Llibertat, 137, a Vilanova i la Geltrú.
+Lottery Dealer Sortpremsa és botiga a MERCAT DE MAR, Carrer de la Llibertat, 137, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://lotterydealersortpremsa.vilanovailageltru.info/) — default
-- [Español](https://lotterydealersortpremsa.vilanovailageltru.info/es/)
-- [English](https://lotterydealersortpremsa.vilanovailageltru.info/en/)
+- [Català](https://lottery-dealer-sortpremsa.vilanovailageltru.info/) — default
+- [Español](https://lottery-dealer-sortpremsa.vilanovailageltru.info/es/)
+- [English](https://lottery-dealer-sortpremsa.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://lotterydealersortpremsa.vilanovailageltru.info
-- Sitemap: https://lotterydealersortpremsa.vilanovailageltru.info/sitemap.xml
+- Home: https://lottery-dealer-sortpremsa.vilanovailageltru.info
+- Sitemap: https://lottery-dealer-sortpremsa.vilanovailageltru.info/sitemap.xml
